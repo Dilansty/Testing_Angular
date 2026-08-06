@@ -4,6 +4,7 @@ import { MeuPrimeiroComponente } from './meu-primeiro-componente/meu-primeiro-co
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [RouterOutlet, MeuPrimeiroComponente],
   templateUrl: './app.html',
   styleUrl: './app.css'
